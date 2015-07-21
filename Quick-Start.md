@@ -1,18 +1,18 @@
-# Install
+## Install
 
-## Install with Bower
+### Install with Bower
 
 Use Bower for easy install and version management:
 
 `$ bower install emerald --save`
 
-## Manual download
+### Manual download
 
 Download [ZIP of the latest version](https://github.com/lmc-eu/emerald/archive/master.zip) with compiled and minified CSS, LESS source files, and JavaScript included. Unzip it somewhere in your project folder (`lib` folder could be a good idea).
 
-# Use
+## Use
 
-## What is included
+### What is included
 
 Get familiar with the Emerald folder structure. Depending on your needs you will either use CSS or LESS files.
 
@@ -28,7 +28,7 @@ emerald/
     └── variables.less
 ```
 
-## Without Compilation
+### Without Compilation
 
 Using directly Emerald's CSS is a quicker and easier way. Just include provided `emerald.css` file to you page. Here I suppose you have downloaded Emerald inside `lib` folder, make sure you replace it with the correct path.
 
@@ -43,7 +43,7 @@ Using directly Emerald's CSS is a quicker and easier way. Just include provided 
 ...
 ```
 
-## With Compilation
+### With Compilation
 
 When you include source LESS files and then compile them, you will have access to mixins and variables. This way you can change number of columns, responsive breakpoints, and other behaviour.
 
