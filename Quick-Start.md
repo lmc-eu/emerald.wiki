@@ -63,7 +63,7 @@ The most interesting and unique thing about Emerald is the way it works with its
 
 ### Responsiveness
 
-
+In the following table you can see how grid work on different devices. These three are default, of course you can change any number in there if you decide to modify the system.
 
 <table>
   <thead>
@@ -103,6 +103,10 @@ The most interesting and unique thing about Emerald is the way it works with its
     </tr>
   </tbody>
 </table>
+
+This means columns add up when resolution increases, see the next image or [try it yourself](http://lmc-eu.github.io/emerald/demo/showcase.html):
+
+![](http://lmc-eu.github.io/emerald/images/showcase.png)
 
 ## Coding layout
 
