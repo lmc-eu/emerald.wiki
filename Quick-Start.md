@@ -56,3 +56,19 @@ Import emerald inside your LESS file. Here I suppose you have a working LESS set
 All other files are linked from this main style with correct folder.
 
 **Tip**: All Emerald files have inline comments which explain how to use mixins and variables. Do not hesitate to [explore the source code](https://github.com/lmc-eu/emerald/tree/master/less).
+
+## Columns concept
+
+Device       | Mobile   | Tablet         | Desktop
+-------------|:--------:|:--------------:|:-----:
+Screen width | < 768px  | 768px - 1020px | > 1020px
+Columns      | 8        | 16             | 25
+Modifier     | `--palm` | `--lap`        | `--desk`
+
+## Coding layout
+
+### Wrapper
+
+### Grid
+
+### Columns
