@@ -68,10 +68,10 @@ The most interesting and unique thing about Emerald is the way it works with its
 <table>
   <thead>
     <tr>
-      <th>Device</th>
-      <th align="center">Mobile</th>
-      <th align="center">Tablet</th>
-      <th align="center">Desktop</th>
+      <th width="25%">Device</th>
+      <th align="center" width="25%">Mobile</th>
+      <th align="center" width="25%">Tablet</th>
+      <th align="center" width="25%">Desktop</th>
     </tr>
   </thead>
   <tbody>
