@@ -108,6 +108,8 @@ This means columns add up when resolution increases, see the next image or [try 
 
 ![](http://lmc-eu.github.io/emerald/images/showcase.png)
 
+### Nesting
+
 ## Coding layout
 
 ### Wrapper
@@ -115,3 +117,7 @@ This means columns add up when resolution increases, see the next image or [try 
 ### Grid
 
 ### Columns
+
+#### Whitespace
+
+#### E-zero classes
