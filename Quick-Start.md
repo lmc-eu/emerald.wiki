@@ -59,11 +59,48 @@ All other files are linked from this main style with correct folder.
 
 ## Columns concept
 
-Device       | Mobile   | Tablet         | Desktop
--------------|:--------:|:--------------:|:-----:
-Screen width | < 768px  | 768px - 1020px | > 1020px
-Columns      | 8        | 16             | 25
-Modifier     | `--palm` | `--lap`        | `--desk`
+The most interesting and unique thing about Emerald is the way it works with its columns. Namely that column count varies across devices, that gutters are the same width as columns, and that columns are—in certain meaning—global.
+
+### Responsiveness
+
+
+
+<table>
+  <thead>
+    <tr>
+      <th>Device</th>
+      <th align="center">Mobile</th>
+      <th align="center">Tablet</th>
+      <th align="center">Desktop</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Screen width</td>
+      <td align="center">&lt; 768px</td>
+      <td align="center">768px - 1020px</td>
+      <td align="center">&gt; 1020px</td>
+    </tr>
+    <tr>
+      <td>Column count</td>
+      <td align="center">8</td>
+      <td align="center">16</td>
+      <td align="center">25</td>
+    </tr>
+    <tr>
+      <td>Column width</td>
+      <td align="center">6vw</td>
+      <td align="center">20px</td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td>Postfix</td>
+      <td align="center"><code>--palm</code></td>
+      <td align="center"><code>--lap</code> or blank</td>
+      <td align="center"><code>--desk</code></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Coding layout
 
