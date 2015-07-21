@@ -47,3 +47,12 @@ Using directly Emerald's CSS is a quicker and easier way. Just include provided 
 
 When you include source LESS files and then compile them, you will have access to mixins and variables. This way you can change number of columns, responsive breakpoints, and other behaviour.
 
+Import emerald inside your LESS file. Here I suppose you have a working LESS setup, and you have downloaded Emerald inside `lib` folder, make sure you replace it with the correct path.
+
+```
+@import "lib/emerald/less/emerald.less";
+```
+
+All other files are linked from this main style with correct folder.
+
+**Tip**: All Emerald files have inline comments which explain how to use mixins and variables. Do not hesitate to [explore the source code](https://github.com/lmc-eu/emerald/tree/master/less).
