@@ -89,9 +89,11 @@ The most interesting and unique thing about Emerald is the way it works with its
     </tr>
     <tr>
       <td>Column width</td>
-      <td align="center">6vw</td>
-      <td align="center">20px</td>
-      <td align="center"></td>
+      <td align="center" rowspan="2">6vw</td>
+      <td align="center" colspan="2" rowspan="2">20px</td>
+    </tr>
+    <tr>
+      <td>Gutter width</td>
     </tr>
     <tr>
       <td>Postfix</td>
