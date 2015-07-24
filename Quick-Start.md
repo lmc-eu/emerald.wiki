@@ -112,12 +112,37 @@ This means columns add up when resolution increases, see the next image or [try 
 
 ## Coding layout
 
-### Wrapper
+Add the following basic code with two blocks. All parts are explained below.
+
+```
+<div class="wrapper">
+    <div class="grid"><!--
+        --><div class="grid__item">…</div><!--
+        --><div class="grid__item e-4--palm e-8 e-12--desk">…</div><!--
+    --></div>
+</div>
+```
+
+### Items
+
+
 
 ### Grid
 
-### Columns
+Items are organised in `.grid` elements. It is required that `.grid__item`'s (immediate) parent is a `.grid` element.
 
-#### Whitespace
+### Wrapper
 
-#### E-zero classes
+The wrapping class `.wrapper` ensures that the content of the page is centered. Every `.grid` element has to have exactly one `.wrapper` ancestor.
+
+## Notes
+
+### Class crossing
+
+Never add your own classes to `.grid` or `.grid__item` elements, e.g. for text centering. Always nest a block inside and style it.
+
+Conversely, never use `.grid` or `.grid__item` specific modifier elsewhere, e.g. `.grid--right` on a paragraph. These classes may have a side-effect.
+
+### Whitespace
+
+### E-zero classes
