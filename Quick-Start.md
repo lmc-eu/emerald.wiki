@@ -98,7 +98,7 @@ In the following table you can see how grid work on different devices. These thr
     <tr>
       <td>Postfix</td>
       <td align="center"><code>--palm</code></td>
-      <td align="center"><code>--lap</code> or blank</td>
+      <td align="center">blank (<code>--lap</code>)</td>
       <td align="center"><code>--desk</code></td>
     </tr>
   </tbody>
@@ -125,7 +125,15 @@ Add the following basic code with two blocks. All parts are explained below.
 
 ### Items
 
+Any content can be wrapped in a `.grid__item` element. These elements can span across certain amount of columns on different devices.
 
+By default an item is full-width. To set its size add a class in the following format:
+
+| Emerald specific prefix | Size                 | Device postfix              |
+|:-----------------------:|:--------------------:| :--------------------------:|
+| `.e-`                   | an integer, e.g. `4` | `--palm`, `--desk`, or blank|
+
+These size classes apply in a mobile-first manner. An item with class `.e-2--palm` will span across 2 columns on mobile, tablet, and desktop (on each device 2 columns represent different portion of the screen) unless changed by a class for a “bigger” device.
 
 ### Grid
 
