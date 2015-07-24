@@ -155,7 +155,7 @@ Conversely, never use `.grid` or `.grid__item` specific modifier elsewhere, e.g.
 
 Emerald takes advantage of *inline-block* ordering in the browsers. This means items behave as if they are word on a line.
 
-**Because of this the must not be a whitespace between any two items.**
+**Because of this there must not be whitespace between any two items.**
 
 There are several methods how to achieve that (see related article [Fighting the Space Between Inline Block Elements](https://css-tricks.com/fighting-the-space-between-inline-block-elements/) at CSS Tricks), in the docs and examples we will remove the spaces by comments.
 
