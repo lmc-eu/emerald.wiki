@@ -10,9 +10,13 @@ Simple showcase of all columns, different colours for each device specific colum
 
 @TODO
 
-## Grid positioning
+## Grid positions
 
-@TODO
+![](http://lmc-eu.github.io/emerald/images/grid-positions.png)
+
+[Open »](http://lmc-eu.github.io/emerald/demo/grid-positions.html)
+
+All options of grid positions, including vertical center; cf. related article [[Grid modifications]].
 
 ## Columns push and pull
 
