@@ -155,8 +155,12 @@ Conversely, never use `.grid` or `.grid__item` specific modifier elsewhere, e.g.
 
 Emerald takes advantage of *inline-block* ordering in the browsers. This means items behave as if they are word on a line.
 
-**Because of this there must not be whitespace between any two items.**
+**Because of this there MUST NOT be whitespace between any two items.**
 
 There are several methods how to achieve that (see related article [Fighting the Space Between Inline Block Elements](https://css-tricks.com/fighting-the-space-between-inline-block-elements/) at CSS Tricks), in the docs and examples we will remove the spaces by comments.
 
 ### E-zero classes
+
+Classes `.e-0--palm`, `.e-0`, and `.e-0--desk` completely hide a column on a specific device. Such column then neither affects any other column nor occupies a space.
+
+Please note that these classes do not follow the  mobile-first manner, e.g. `.e-0` will be visible on desktop by default. However, they can be combined, `.e-0.e-0--desk` would make a column hidden on both tablet and desktop.
